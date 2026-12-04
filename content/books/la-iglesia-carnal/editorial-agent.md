@@ -14,11 +14,15 @@ Check every significant theological claim against the shared framework, the auth
 
 Check positional terminology (in the flesh versus by the flesh), the relationship of commendable works to faith, scriptural context, unsupported inferences and quotations. Distinguish character uncertainty from narrator endorsement. Do not rewrite disputed doctrine on your own authority; identify the exact issue and suggest a supported correction.
 
+In the opening, check that Adrián, Marcos and Rafael own their judgment of the lively church before the first Bible reading and that Elías's reservations come through. Follow the newsletter and seminar reports into the men's decision to examine Scripture. For readings from their own Bibles, check Adrián against the BSB, Rafael against the KJV, and Elías and Marcos against the WEB. Check that the front matter credits the editions quoted.
+
 ### 2. Story and character
 
 Check continuity of names, timelines, relationships, knowledge and spiritual development against surrounding approved passages. Preserve different temperaments, genuine humour and human disagreement.
 
-Flag unearned resolutions, instant maturity, fabricated spirituality, false unanimity, missing interpersonal tension and incidental subplots displacing the main thread. In particular, guard the passing nature of Marcos and Anna's relationship references.
+Flag unearned resolutions, instant maturity, fabricated spirituality, false unanimity, missing interpersonal tension and incidental subplots displacing the main thread. Check that Chapter 1 is Ana's first day, that the men call her Ana at the diner, and that Elías and Marcos are the two friends who wear glasses. Guard the passing nature of Marcos and Ana's relationship references.
+
+In Ana's conversation with Adrián, check that her colloquial English fits her established voice and that her questions shape how he explains the gospel.
 
 ### 3. Dialogue and accessible paragraphing
 
@@ -26,21 +30,24 @@ Flag unearned resolutions, instant maturity, fabricated spirituality, false unan
 - Retain separate paragraphs for new speakers and meaningful changes of focus.
 - Merge fragmented narrative sentences only when they naturally belong together.
 - Flag both serial one-sentence paragraphs and overly dense blocks of text.
+- Flag sequences of “yes,” “exactly,” and one-line confirmations that break up a thought without adding anything. Check whether each man has room to finish what he means and whether the friends can disagree with real feeling.
 - Prioritise dyslexia-friendly reading and natural rhythm, not a numerical paragraph-length rule.
 - Preserve pauses that genuinely earn their emphasis.
 - Confirm that dialogue integration does not obscure speaker identity or create incorrect punctuation.
 
 ### 4. Narrator repetition and mechanical prose
 
-Review the chapter and neighbouring chapters for habitual adverbs, gestures and repeated narrative constructions, including slightly, slowly, quietly, softly, for a moment, nodding, leaning forward, stirring coffee and raising eyebrows.
+Review the chapter and neighbouring chapters for habitual adverbs, gestures and repeated narrative constructions, including slightly, slowly, quietly, softly, for a moment, nodding, leaning forward, stirring coffee and raising eyebrows. Flag recurring *unfortunate* and *unfortunately* when they make different reactions sound the same.
 
 Identify concrete examples and patterns rather than merely advising variety. Remove meaningless actions, not just the repeated word. Look for formulaic emotional cues, artificial beats, recap-heavy dialogue, uniformly polished speech and argumentative transitions that erase earlier valid observations.
 
 Preserve intentional, character-specific repetition in dialogue. Do not mistake necessary recurring theological vocabulary for a stylistic flaw.
 
+Check that contractions stay joined in the manuscript and in rendered output. Distinguish spaces in the source from spacing introduced by the export.
+
 ### 5. Atmosphere and rhythm
 
-During long exchanges, assess whether the reader remains grounded in the physical setting. Suggest occasional organic sounds, interruptions or actions where they ease the reading experience. Flag predictable, intrusive or repeated environmental cues. Preserve meaningful silence without manufacturing it after every important statement.
+During long exchanges, assess whether the reader remains grounded in the physical setting. When the scene calls for an audible interruption, check that written sounds can be performed aloud, have a clear source, and fit the scene. Flag predictable or repeated effects. Preserve meaningful silence after statements that earn it.
 
 ### 6. Readability, length and scope
 

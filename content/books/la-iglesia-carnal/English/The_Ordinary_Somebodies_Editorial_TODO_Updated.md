@@ -7,7 +7,7 @@
 
 - [ ] **Elías — cardiologist.** First light mention around Chapter 5. Show his demanding work and professional competence in passing, without a résumé-like introduction.
 - [ ] **Marcos — owner of a private aviation company operating Learjets.** Introduce after Elías, through a brief natural reference to operations, aircraft, or a work interruption.
-- [ ] **Matías — civil engineer and owner of multiple companies.** Introduce after Marcos, through a project, practical concern, or incidental conversation.
+- [ ] **Rafael — civil engineer and owner of multiple companies.** Introduce after Marcos, through a project, practical concern, or incidental conversation.
 - [ ] **Adrián — CEO of a health insurance company.** Introduce last, through an ordinary reference to work, leadership, or a board meeting.
 - [ ] Spread these details across chapters; do **not** introduce all four professions together or turn their careers into surprise revelations.
 - [ ] Check existing chapters for continuity before inserting any career details, including time, geography, and responsibilities.
@@ -19,13 +19,13 @@
 - [ ] Keep business talk largely **out of Deb's Place**. Occasional one- or two-line references are enough.
 - [ ] Preserve their teasing, warmth, vulnerability, easy familiarity, and ordinary routines.
 - [ ] Let their work occasionally inform their habits and perspectives without reducing them to professional stereotypes.
-- [ ] Preserve their Latin American identities naturally: Adrián (Colombian), Matías (Argentine), Marcos (Peruvian), Elías (Bolivian). Use cultural memories and friendly banter without caricature or exaggerated accents.
+- [ ] Preserve their Latin American identities naturally: Adrián (Colombian), Rafael (Argentine), Marcos (Peruvian), Elías (Bolivian). Use cultural memories and friendly banter without caricature or exaggerated accents.
 - [ ] Preserve Anna's grounded, unawed relationship with the group. Deb's Place is a gathering of friends, not a business club.
 
 ### 3. Preserve the theological and narrative purpose
 
 - [ ] Professional excellence is not itself carnality. Distinguish legitimate competence and good work from confidence in self as a source of spiritual life.
-- [ ] Their religious preferences echo their personal tendencies without being mechanically determined by their careers: Adrián/Corinth (manifestations), Matías/Galatia (discipline), Marcos/Laodicea (accomplishment), Elías/Ephesus (discernment and knowledge).
+- [ ] Their religious preferences echo their personal tendencies without being mechanically determined by their careers: Adrián/Corinth (manifestations), Rafael/Galatia (discipline), Marcos/Laodicea (accomplishment), Elías/Ephesus (discernment and knowledge).
 - [ ] Keep their ongoing enjoyment of Christ visible in ordinary moments, not only in theological dialogue.
 - [ ] Protect the late-story recognition: **“In every case, the flesh gets to be somebody.”** Do not reveal or over-explain it too early.
 - [ ] Their position in Christ is already secure; their understanding and enjoyment of Him are changing. They do not need to become somebody through religious achievement.
@@ -41,7 +41,7 @@
 ### 5. Editorial pass checklist
 
 - [ ] Read the full manuscript for established biographical facts and contradictions.
-- [ ] Place career references sparingly and organically, beginning with Elías around Chapter 5 and then Marcos, Matías, Adrián.
+- [ ] Place career references sparingly and organically, beginning with Elías around Chapter 5 and then Marcos, Rafael, Adrián.
 - [ ] Check that no chapter becomes a status display or exposition dump.
 - [ ] Check that the men remain distinctly voiced, approachable, and convincingly close friends.
 - [ ] Check that their professions enrich rather than displace the central investigation and growing enjoyment of Christ.
@@ -60,7 +60,7 @@
 
 ### 7. Develop four distinct, evolving personalities
 
-- [ ] Give Adrián, Matías, Marcos, and Elías recognizable voices, habits, humor, vulnerabilities, interests, and responses to difficulty beyond their preferred theological emphases.
+- [ ] Give Adrián, Rafael, Marcos, and Elías recognizable voices, habits, humor, vulnerabilities, interests, and responses to difficulty beyond their preferred theological emphases.
 - [ ] Reveal personality through scenes, relationships, disagreements, and choices rather than explanatory character summaries.
 - [ ] Vary chapter openings, meal routines, and endings; avoid repetitive arrival–breakfast–verse–bill–drive-home patterns.
 - [ ] Reduce mechanical dialogue in which each man contributes only one sentence at a time. Allow sustained thoughts, natural pauses, and conversations that sound like longtime friends.
@@ -75,7 +75,7 @@
 
 ### 9. Show how all four men have changed—including their understanding of church
 
-- [ ] Trace a credible individual arc for each man: Adrián's attraction to visible manifestations, Matías's reliance on discipline, Marcos's trust in success and results, and Elías's confidence in doctrinal mastery.
+- [ ] Trace a credible individual arc for each man: Adrián's attraction to visible manifestations, Rafael's reliance on discipline, Marcos's trust in success and results, and Elías's confidence in doctrinal mastery.
 - [ ] Show how their concept of *church* changes—not merely their private understanding of Christian living. What do they now recognize as the purpose of gathering, teaching, fellowship, ministry, and mutual care?
 - [ ] Let changed convictions affect concrete choices: how they relate to other believers, approach their congregations, respond to disagreement, and understand the church's responsibility to teach the gospel.
 - [ ] Avoid implying that all four have arrived at flawless understanding or that every church they previously attended is uniformly deficient.

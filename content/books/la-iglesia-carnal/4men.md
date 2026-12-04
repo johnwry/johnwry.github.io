@@ -15,7 +15,7 @@
 - neatly kept hair
 - intellectual demeanor
 
-**Matías**
+**Rafael**
 
 - strong jaw
 - intense eyes
@@ -31,3 +31,13 @@
 - reserved expression
 - analytical look
 - clean and structured appearance (engineer type)
+
+**Ana**
+
+- older and lean, with a weathered face, high cheekbones and ragged, greying hair
+- direct manner
+- several tattoos and visible old scars on her forearms
+- has lived through hard years
+- raised her children on her own
+- her children are grown and have moved on with their own lives
+- speaks rough, colloquial English and asks direct questions
