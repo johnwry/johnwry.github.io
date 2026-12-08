@@ -70,3 +70,9 @@ Scripture challenges a system people sincerely believe is helping their church
 - participating is sharing each other's burdens, joys, discouragements etc etc. 
 
 - just because i'm different (or the same) doesn't make me wrong or right. Just because i'm familiar doesn't make what i have to say any less examinable. The Bereans were noble becuase they put the apostle Paul to the test according to the scriptures. 
+
+
+
+
+
+So Romans 1:16 is not merely saying the gospel *has* a powerful message. **The gospel is the means by which God’s saving power goes to work.**
