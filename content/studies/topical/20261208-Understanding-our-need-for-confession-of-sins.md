@@ -6,378 +6,175 @@ author: John Wry
 
 # **Understanding our need for Confession of sins**
 
-*It might now be what it think*
+*It might not be what you've been told to think*
 
-We often hear that when believers sin, they lose fellowship with God and
+If the blood of Jesus cleanses us from all sin as we walk in the light, why do we need to confess our sins?
 
-remain out of fellowship until they confess. Then God forgives, and
+Before John says anything about walking in the light or confessing our sins, he tells us something about God.
 
-fellowship is restored.
+# God is light
 
-But is that exactly what Scripture says?
+> “This is the message which we have heard from him and announce to you, that God is light, and in him is no darkness at all.” — 1 John 1:5
 
-When we read 1 John 1 carefully alongside Psalm 32, a different picture emerges. Confession
+> “But if we walk in the light as he is in the light, we have fellowship with one another, and the blood of Jesus Christ his Son cleanses us from all sin.” — 1 John 1:7
 
-doesn’t seem to be the means by which we reenter fellowship with God. It’s the response of
+**God himself is the reference point for walking in the light.**
 
-someone whom the light has reached and who no longer wants to hide what they’ve done.
+What does John say is true as we walk in that light?
 
-Confession doesn’t create the light. We confess because the light has exposed what was hidden.
+- We have fellowship with one another.
+- The blood of Jesus Christ his Son cleanses us from all sin.
 
-Fellowship doesn’t begin with our confession
+Who is being cleansed? The very people John describes as walking in the light. When does the blood of Jesus cleanse us? **As we walk in the light.**
 
-John opens his first letter by proclaiming Christ.
+When John turns to confession, he tells us what God does when we confess our sins.
 
-“that which we have seen and heard we declare to you, that you also may have fellowship with
+> “If we confess our sins, he is faithful and righteous to forgive us the sins and to cleanse us from all unrighteousness.” — 1 John 1:9
 
-us. Yes, and our fellowship is with the Father and with his Son, Jesus Christ.”
+John doesn’t say that having confessed our sins establishes that we’re walking in the light. Between verses 7 and 9, he gives us this warning.
 
-—1 John 1:3
+> “If we say that we have no sin, we deceive ourselves, and the truth is not in us.” — 1 John 1:8
 
-Fellowship begins when Christ is proclaimed and we receive him. As 1 Corinthians 1:9 tells us,
+If I say, “I walk in the light, so I have no sin,” how do my words stand up to verse 8?
 
-God calls us into fellowship with his Son. The Father sent the Son, the Son gave his life, and the
+# With whom do we have fellowship?
 
-Spirit abides in those who belong to Christ.
+John begins his letter by telling his readers why he is declaring what he has seen and heard.
 
-That’s why our fellowship with God doesn’t begin anew each morning when we confess our sins
+> “that which we have seen and heard we declare to you, that you also may have fellowship with us. Yes, and our fellowship is with the Father and with his Son, Jesus Christ.” — 1 John 1:3
 
-the right way. Nor does it spring from our ability to live a blameless life.
+Notice how John speaks first of his readers having fellowship “with us” and then of “our fellowship” with the Father and his Son. Paul likewise tells the Corinthians that God called them into fellowship with his Son (1 Corinthians 1:9).
 
-God gives us this fellowship in his Son.
+What bearing does it have on our fellowship with God that he is light?
 
-Yet there’s something distinctive about this fellowship. It’s fellowship with the God who is light.
+John has already told us that there is no darkness at all in God (verse 5). Now listen to what he says about how we walk.
 
-“This is the message which we have heard from him and announce to you, that God is light, and
+> “If we say that we have fellowship with him and walk in the darkness, we lie and don’t tell the truth.” — 1 John 1:6
 
-in him is no darkness at all.”
+> “But if we walk in the light as he is in the light, we have fellowship with one another, and the blood of Jesus Christ his Son cleanses us from all sin.” — 1 John 1:7
 
-—1 John 1:5
+In verse 6, what do we **say**? We claim to have fellowship **with him**. How do we **walk**? In darkness. John calls that claim a lie.
 
-So we can only live in fellowship with God in the light. Walking in the light doesn’t earn us that
+In verse 7, John again directs our attention to God. We walk in the light **as he is in the light**. In that light we have fellowship with one another, and the blood of Jesus cleanses us from all sin.
 
-fellowship. We simply cannot share in the life of the God who is light while choosing darkness as
+Later, John describes someone who says he is in the light yet hates his brother. John says that person is in darkness. Of the one who loves his brother, John says that he remains in the light (1 John 2:9–11).
 
-our way of life.
+# What do we say about our sin?
 
-Walking in the light doesn’t mean we never sin
+Three times in the opening chapter, John uses the expression “If we say.” Each time, he tells us what our words reveal.
 
-John makes two parallel statements in his first letter.“If we say that we have fellowship with him and walk in the darkness, we lie and don’t tell the
+- If we say we have fellowship with God while walking in darkness, we lie (verse 6).
+- If we say we have no sin, we deceive ourselves (verse 8).
+- If we say we haven’t sinned, we make God a liar (verse 10).
 
-truth.”
+Between the last two claims, John writes, “If we confess our sins” (verse 9).
 
-—1 John 1:6
+Listen to the difference between “we have no sin” in verse 8 and “we haven’t sinned” in verse 10. One denies that we have sin. The other denies that we have sinned. In verse 9, what does John say we confess? **Our sins.**
 
-“But if we walk in the light as he is in the light, we have fellowship with one another, and the
+Proverbs adds something important about what we do with the sin we confess.
 
-blood of Jesus Christ his Son cleanses us from all sin.”
+> “He who conceals his sins doesn’t prosper, but whoever confesses and renounces them finds mercy.” — Proverbs 28:13
 
-—1 John 1:7
+Consider Pharaoh. He told Moses and Aaron, “I have sinned this time. Yahweh is righteous, and I and my people are wicked.” When the storm stopped, he sinned again and hardened his heart (Exodus 9:27, 34).
 
-Walking in darkness is incompatible with fellowship. Yet walking in the light can’t mean living
+Saul also said, “I have sinned.” In the same verse, he asked Samuel to honor him before the elders of his people and before Israel (1 Samuel 15:30).
 
-without ever sinning. Those who walk in the light still need the blood of Jesus to cleanse them
+When I say, “I have sinned,” what do I do about the sin I’ve acknowledged? Proverbs speaks of both confessing it and renouncing it.
 
-“from all sin.”
+# David’s silence and confession in Psalm 32
 
-The verse doesn’t say, “If we walk in the light, we no longer have sin.”
+David begins by describing the blessing of forgiveness. He speaks of the person whose sin is covered and in whose spirit there is no deceit (Psalm 32:1–2). Then he tells us what happened when he kept silent.
 
-It says that as we walk in the light, the blood of Jesus cleanses us from all sin.
+> “When I kept silence, my bones wasted away through my groaning all day long. For day and night your hand was heavy on me.” — Psalm 32:3–4
 
-The very next verse confirms this.
+David describes his suffering and the weight of God’s hand upon him. Then he tells us what he said to God.
 
-“If we say that we have no sin, we deceive ourselves, and the truth is not in us.”
+> “I acknowledged my sin to you. I didn’t hide my iniquity. I said, I will confess my transgressions to Yahweh, and you forgave the iniquity of my sin. Selah.” — Psalm 32:5
 
-—1 John 1:8
+What did David acknowledge? His sin. What did he stop hiding? His iniquity. What did he say he would confess? His transgressions. Then David turns from what he did to what God did. He says, “you forgave the iniquity of my sin.”
 
-When we deny our sin, we aren’t walking in the light. We’re deceiving ourselves about the very
+In verse 5, David tells God what he no longer hides. Two verses later, he tells God where he finds refuge.
 
-thing the light reveals.
+> “You are my hiding place. You will preserve me from trouble. You will surround me with songs of deliverance. Selah.” — Psalm 32:7
 
-Nor does 1 John 2:1 say that believers lose access to Christ when they sin.
+# When Nathan confronted David
 
-“If anyone sins, we have a Counselor with the Father, Jesus Christ, the righteous.”
+**Psalm 32 names neither the sin David confessed nor the occasion of his confession.** In 2 Samuel 11–12, we have an account in which both the sin and the circumstances are named.
 
-—1 John 2:1
+Before Nathan spoke to David, the account had already told us that what David had done displeased Yahweh (2 Samuel 11:27). Yahweh sent Nathan to David. After telling him a story about a rich man who took a poor man’s lamb, Nathan said,
 
-Even when we sin, we still have a Counselor who acts as our Advocate with the Father. Christ
+> “You are the man!” — 2 Samuel 12:7
 
-doesn’t wait until we confess to become our Advocate. We have him when we sin.
+Nathan went on to confront David about the death of Uriah and the taking of his wife (2 Samuel 12:9). David answered,
 
-So we shouldn’t automatically assume that committing a sin means we’ve lost fellowship with
+> “I have sinned against Yahweh.” — 2 Samuel 12:13
 
-God. John distinguishes between committing a sin and walking in darkness as a way of life.
+Nathan replied,
 
-To confess is to stop hiding our sin
+> “Yahweh also has put away your sin. You will not die.” — 2 Samuel 12:13
 
-After rejecting the claim that we have no sin, John shows us how those who walk in the light
+Here we know who confronted David and what David confessed. Psalm 32 gives us no basis for identifying the occasion it describes with Nathan’s visit.
 
-respond.
+# Confession and forgiveness in Psalm 32 and 1 John 1
 
-“If we confess our sins, he is faithful and righteous to forgive us the sins and to cleanse us from
+| **Subject** | **Psalm 32**                                                 | **1 John 1**                                                 |
+| ----------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| Deceit      | David calls the person in whose spirit there is no deceit blessed (verse 2). | If we say we have no sin, we deceive ourselves (verse 8).    |
+| Confession  | David acknowledges his sin to God and says he will confess his transgressions (verse 5). | John speaks of confessing our sins (verse 9).                |
+| Forgiveness | David tells God that he forgave the iniquity of his sin (verse 5). | God is faithful and righteous to forgive us when we confess our sins (verse 9). |
 
-all unrighteousness.”
+David speaks of what God did for him. John speaks of what God does when we confess our sins. John also tells us what cleanses us from all sin as we walk in the light (1 John 1:7).
 
-—1 John 1:9
+# What happens when we sin?
 
-When we confess, we aren’t telling God something he didn’t know. Nor are we trying to feel sorry
+John tells us why he is writing and what we have if we sin.
 
-enough to pay for what we’ve done.
+> “My little children, I write these things to you so that you may not sin. If anyone sins, we have a Counselor with the Father, Jesus Christ, the righteous.” — 1 John 2:1
 
-To confess is to let go of the lie.The progression in 1 John 1 is clear.
+> “And he is the atoning sacrifice for our sins, and not for ours only, but also for the whole world.” — 1 John 2:2
 
-If we claim to have fellowship with God while walking in darkness, we lie.
+Why does John write? So that we may not sin. What do we have if anyone sins? A Counselor with the Father. And whom does John identify as the atoning sacrifice for our sins? Jesus Christ, the righteous.
 
-If we say we have no sin, we deceive ourselves.
+# Does John say that confession restores fellowship?
 
-If we confess our sins, God forgives us and cleanses us.
+We sometimes hear that every time we sin, we lose fellowship with God until we confess. Where does John speak of fellowship, and what does he say about confession?
 
-If we say we haven’t sinned, we make God a liar.
+John begins with who God is. God is light (verse 5). A claim to fellowship with him while walking in darkness is a lie (verse 6). If we walk in the light as he is in the light, we have fellowship with one another, and the blood of Jesus cleanses us from all sin (verse 7).
 
-John speaks of confession in the midst of a discussion about truth and lies, deception, light and
+Now read verse 9 again. What does John say God does when we confess our sins?
 
-darkness. To confess, then, is to agree with the truth the light has revealed.
+**He forgives us our sins and cleanses us from all unrighteousness.**
 
-Yet saying “I have sinned” doesn’t necessarily mean we’re walking in the light. Consider what
+John uses the word *fellowship* in verses 3, 6, and 7. In verse 9, he promises forgiveness and cleansing. He doesn’t say in that verse that fellowship is restored.
 
-Pharaoh said.
+These verses don’t say that every individual sin breaks fellowship. They also don’t say that sin can never affect fellowship. John’s own warning is specific. If we claim fellowship with God while walking in darkness, we lie (verse 6).
 
-“I have sinned this time. Yahweh is righteous, and I and my people are wicked.”
+# Where does confession come in?
 
-—Exodus 9:27
+**What if I sin as I walk in the light?**
 
-But as soon as the judgment ended, he sinned again and hardened his heart.
+The same John who says that Jesus’ blood cleanses us as we walk in the light warns us against saying we have no sin (1 John 1:7–8). When I sin, do I deny what I’ve done, or do I confess it? John tells me what God does when I confess.
 
-Saul, too, said, “I have sinned.” Yet in the very next breath, he asked Samuel to honor him before
+> “If we confess our sins, he is faithful and righteous to forgive us the sins and to cleanse us from all unrighteousness.” — 1 John 1:9
 
-the elders and the people. He was still concerned about preserving his standing in their eyes.
+**What if I’ve been walking in darkness and the light exposes what I’ve been hiding?**
 
-That’s why Proverbs goes beyond the mere words of a confession.
+John describes someone who stays away from the light for fear that his deeds will be exposed. Then he describes someone who comes to the light so that his deeds may be seen (John 3:20–21).
 
-“He who conceals his sins doesn’t prosper, but whoever confesses and renounces them finds
+What does it sound like to stop hiding a sin? Listen again to David. “I acknowledged my sin to you. I didn’t hide my iniquity” (Psalm 32:5).
 
-mercy.”
+Suppose I’ve been saying that I’m in the light while hating my brother. Then I read John’s words and recognize myself in them.
 
-—Proverbs 28:13
+> “He who says he is in the light and hates his brother is in the darkness even until now.” — 1 John 2:9
 
-Biblical confession is no religious password. It means we truly stop covering up our sin.
+I confess to God that I’ve hated my brother. I’ve now acknowledged the very thing I was denying. Now I have to read the next verse, too.
 
-David and the guilt of his sin
+> “He who loves his brother remains in the light, and there is no occasion for stumbling in him.” — 1 John 2:10
 
-In Psalm 32, David describes this same reality from his own experience.
+What might that love look like today? John asks about a man who sees his brother in need, has the means to help him, and closes his heart to him. He calls us to love “in deed and truth” (1 John 3:17–18).
 
-“I acknowledged my sin to you. I didn’t hide my iniquity. I said, I will confess my transgressions
+Proverbs speaks of confessing and renouncing sin (Proverbs 28:13). John speaks of loving my brother and remaining in the light (1 John 2:10). So I have two questions to ask myself. **Have I acknowledged the sin I was hiding? How am I treating the brother I hated?**
 
-to Yahweh, and you forgave the iniquity of my sin. Selah.”
-
-—Psalm 32:5
-
-David uses three expressions that are related but distinct.
-
-His sin
-
-His transgressions
-
-The iniquity of his sin, or the guilt he bore
-
-The sin was what David did. The guilt was what he bore before God because of it.
-
-David never says that his confession took away his guilt. His words to God are “and you forgave
-
-the iniquity of my sin.” David confesses. Yahweh forgives. David stops covering up his sin. Godtakes away his guilt.
-
-Before he confessed, David had tried to keep silent.
-
-“When I kept silence, my bones wasted away through my groaning all day long. For day and
-
-night your hand was heavy on me.”
-
-—Psalm 32:3–4
-
-Did God’s heavy hand make David guilty? No. David was already guilty because he had sinned.
-
-Even before Nathan confronted him, 2 Samuel 11:27 tells us that what David had done was evil
-
-in Yahweh’s sight. His guilt didn’t begin when he felt it or when the prophet pointed it out. It
-
-began when he sinned.
-
-God’s hand did something else. God brought pressure to bear on David, disciplined him, and
-
-exposed what he had done. It became unbearable for David to go on hiding the guilt he already
-
-bore.
-
-Then Yahweh sent Nathan, who said to David,
-
-“You are the man!”
-
-—2 Samuel 12:7
-
-God’s word brought to light what David had hidden. David replied,
-
-“I have sinned against Yahweh.”
-
-—2 Samuel 12:13
-
-Nathan told David that Yahweh had put away his sin. His guilt was gone, though some
-
-consequences remained in this life.
-
-David’s confession didn’t create the light. He confessed because the light of God’s word had
-
-reached his hiding place.
-
-Two passages that shed light on each other
-
-The parallels between Psalm 32 and 1 John 1 are striking.
-
-Psalm 32
-
-1 John 1
-
-David had sinned and transgressed.
-
-Believers still have sin and still commit sins.
-
-David hid his guilt.
-
-Some deny that they have sin or that they have sinned.
-
-Hiding his guilt involved deceit.When we deny our sin, we deceive ourselves and fail to live out the truth.
-
-God’s hand was heavy on David.
-
-God is light, and his message exposes the darkness.
-
-David acknowledged his sin.
-
-Believers confess their sins.
-
-David stopped hiding his guilt.
-
-Believers stop denying their sin and respond to the truth.
-
-Yahweh took away the guilt of David’s sin.
-
-God forgives sins and cleanses us from all unrighteousness.
-
-David found forgiveness, protection, and joy.
-
-Believers enjoy fellowship, cleansing, the help of an Advocate, and fullness of joy.
-
-Psalm 32 stops short of explaining that the blood of Christ is the basis for this cleansing. John
-
-makes it explicit in his first letter.
-
-“the blood of Jesus Christ his Son cleanses us from all sin.”
-
-—1 John 1:7
-
-John also explains why God is faithful and righteous in forgiving us.
-
-“we have a Counselor with the Father, Jesus Christ, the righteous. And he is the atoning sacrifice
-
-for our sins …”
-
-—1 John 2:1–2
-
-God doesn’t forgive us because our confession has paid for anything. He forgives us because
-
-Christ is righteous, because he is our Advocate, and because he is the atoning sacrifice for our
-
-sins.
-
-Do we confess to enter the light or because we’re already in it?
-
-To answer that question, we need to make a distinction.
-
-When we sin as we walk in the light, the light exposes our sin. We respond by confessing it
-
-instead of denying it. In that case, our confession shows that we’re already responding to the
-
-light.
-
-We don’t have to assume that events unfold this way.
-
-Sin → automatic loss of fellowship → confession → restoration of fellowship
-
-We can also understand the sequence this way.Fellowship with God → walking in the light → sin comes to light → confession → forgiveness
-
-and cleansing
-
-But when someone has spent a long time hiding sin and walking in darkness, a genuine
-
-confession may mark a turn toward the light. John 3:21 puts it this way.
-
-“But he who does the truth comes to the light, that his works may be revealed …”
-
-—John 3:21
-
-In either case, confession doesn’t produce the light. It’s an honest response to it.
-
-So there’s no necessary contradiction between saying “I confess because I’m in the light” and “I
-
-come into the light by confessing.” What matters is that God takes the initiative. His light
-
-reveals, his word confronts, and his Spirit works. We stop resisting, give up trying to hide our
-
-sin, and acknowledge the truth.
-
-Sharing in what is already true
-
-God has already called us into fellowship with his Son. Life is already in the Son. The Spirit
-
-already abides in us. Christ is already our Advocate. His blood is already the basis for our
-
-cleansing.
-
-Walking in the light doesn’t make these things true. It means we begin to live out these truths
-
-openly and consciously in our daily lives.
-
-When I walk in the light, I share in what God has already given me in Christ.
-
-That doesn’t make my conduct irrelevant. I can’t say, “I have fellowship with God,” while making
-
-darkness, deceit, and concealment my way of life. John calls that claim a lie.
-
-But I shouldn’t think that every sin cuts me off from fellowship until I find just the right words of
-
-confession to let me back in. Those who walk in the light still need cleansing. Those who sin still
-
-have an Advocate.
-
-Confession doesn’t persuade Christ to welcome us back. We confess because the light has
-
-reached us and we no longer want to defend the very sin from which Christ’s blood cleanses us.
-
-We confess because the light has reached us
-
-Confession doesn’t manufacture remorse, pay our debt, or cleanse us from sin. Nor does it give
-
-our feelings the power to atone for sin.
-
-To confess is to stop hiding our sin.
-
-David’s sin made him guilty. God’s hand exposed his sin and disciplined him. God’s word
-
-revealed the truth. David came out of hiding and confessed. Then Yahweh took away the guilt of
-
-his sin.
-
-We see the same thing in 1 John. The light reveals. The believer neither denies the sin nor makes
-
-excuses for it. The believer confesses. God forgives. The blood of Jesus cleanses. Christ remains
-
-the believer’s Advocate.We can sum it up this way.
-
-Confession isn’t the price we pay to regain fellowship with God. Confession is the response of
-
-those who live in fellowship with the God who is light. When the light exposes our sin, we stop
-
-hiding it, acknowledge the truth, and rest in God’s faithfulness, in the blood of Christ, and in our
-
-Advocate, who speaks in our defense.
+**God is light. As we walk in the light, the blood of Jesus cleanses us from all sin. When we confess our sins, God is faithful and righteous to forgive us and cleanse us from all unrighteousness.** (1 John 1:5, 7, 9)
 
 *Scripture quotations are from the World English Bible (WEB).*
