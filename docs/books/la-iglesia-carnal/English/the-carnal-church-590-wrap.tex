@@ -1,0 +1,91 @@
+% Print-ready KDP paperback wrap for The Carnal Church.
+% Interior: 7 x 10 in, 590 pages, black ink on groundwood paper.
+% KDP groundwood spine formula: page count x 0.00235 in.
+% The established 576-page vector artwork is retained without rasterization;
+% only its spine panel is widened and its front panel repositioned.
+\documentclass{article}
+
+\usepackage[
+  paperwidth=15.6365in,
+  paperheight=10.25in,
+  margin=0in,
+  noheadfoot
+]{geometry}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage[
+  pdftitle={The Carnal Church},
+  pdfauthor={John Wry},
+  pdfsubject={590-page KDP groundwood cover},
+  pdfcreator={pdfLaTeX}
+]{hyperref}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+% Dimensions in PDF big points (72 bp = 1 inch):
+%   back panel including outside bleed: 7.125 in = 513 bp
+%   old spine: 576 x 0.00235 in = 1.3536 in = 97.4592 bp
+%   new spine: 590 x 0.00235 in = 1.3865 in
+% The old source PDF MediaBox rounds its right edge to 1123.46 bp.
+\newcommand{\SourceCover}{English/The_Carnal_Church_KDP_576pg_Wrap.pdf}
+\definecolor{coverteal}{rgb}{0.02745056,0.24313354,0.23921204}
+
+\begin{document}
+\null
+\begin{tikzpicture}[remember picture,overlay]
+  % Back panel: unchanged vector artwork.
+  \node[anchor=south west,inner sep=0pt] at (current page.south west) {%
+    \includegraphics[
+      page=1,
+      viewport=0 0 513 738,
+      clip,
+      width=7.125in,
+      height=10.25in
+    ]{\SourceCover}%
+  };
+
+  % Spine: widened from 1.3536 in to 1.3865 in and kept centered.
+  \node[anchor=south west,inner sep=0pt,xshift=7.125in]
+    at (current page.south west) {%
+    \includegraphics[
+      page=1,
+      viewport=513 0 610.4592 738,
+      clip,
+      width=1.3865in,
+      height=10.25in
+    ]{\SourceCover}%
+  };
+
+  % The source author line was optically right-heavy. Clear only that small
+  % band, then replace the original vector lettering 3.2 bp to the left so
+  % its visible bounds share the spine's centre with the rule above it.
+  \path[fill=coverteal,draw=none]
+    ([xshift=515bp,yshift=48bp]current page.south west)
+    rectangle
+    ([xshift=611bp,yshift=77bp]current page.south west);
+  \node[anchor=south west,inner sep=0pt,xshift=516.97bp,yshift=50bp]
+    at (current page.south west) {%
+    \includegraphics[
+      page=1,
+      viewport=520 50 609 75,
+      clip,
+      width=91.163bp,
+      height=25bp
+    ]{\SourceCover}%
+  };
+
+  % Front panel: unchanged vector artwork, shifted by the added spine width.
+  \node[anchor=south west,inner sep=0pt,xshift=8.5115in]
+    at (current page.south west) {%
+    \includegraphics[
+      page=1,
+      viewport=610.4592 0 1123.46 738,
+      clip,
+      width=7.125in,
+      height=10.25in
+    ]{\SourceCover}%
+  };
+\end{tikzpicture}
+\end{document}
