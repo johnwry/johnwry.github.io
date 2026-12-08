@@ -4,9 +4,9 @@ date: 2026/12/08
 author: John Wry
 ---
 
-# **Understanding our need for Confession of sins**
+# **Understanding our need for confession of sins**
 
-*It might not be what you've been told to think*
+*It might not be what you think*
 
 If the blood of Jesus cleanses us from all sin as we walk in the light, why do we need to confess our sins?
 
