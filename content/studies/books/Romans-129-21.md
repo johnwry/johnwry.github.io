@@ -667,3 +667,71 @@ That distinction may be the key to understanding the organization of the entire 
 | 20    | you will heap coals of fire on his head.”                    |
 | 21    | Don’t be overcome by evil,                                   |
 | 21    | **but** overcome evil with good.                             |
+
+-----
+
+Verse			Thought
+9 Let love be without hypocrisy.
+
+9 Abhor that which is evil.
+
+9 Cling to that which is good.
+
+10 In love of the brothers be tenderly affectionate to one another;
+
+10 in honor preferring one another;
+
+11 not lagging in diligence;
+
+11 fervent in spirit;
+
+11 serving the Lord;
+12 rejoicing in hope;
+12 enduring in troubles;
+12 continuing steadfastly in prayer;
+13 contributing to the needs of the saints;
+
+13 given to hospitality.
+
+14 Bless those who persecute you;
+14 bless,
+14 and don’t curse.
+
+15 Rejoice with those who rejoice.
+
+15 Weep with those who weep.
+
+16 Be of the same mind one toward another.
+16 Don’t set your mind on high things,
+
+16 but associate with the humble.
+
+16 Don’t be wise in your own conceits.
+
+17 Repay no one evil for evil.
+
+17 Respect what is honorable in the sight of all men.
+
+18 If it is possible,
+
+18 as much as it is up to you,
+
+18 be at peace with all men.
+
+19 Don’t seek revenge yourselves, beloved,
+19 but give place to God’s wrath.
+19 For it is written,
+19 “Vengeance belongs to me;
+19 I will repay,
+19 says the Lord.”
+
+20 Therefore “If your enemy is hungry,
+20 feed him.
+
+20 If he is thirsty,
+20 give him a drink;
+20 for in doing so,
+20 you will heap coals of fire on his head.”
+
+21 Don’t be overcome by evil,
+21 but overcome evil with good.
